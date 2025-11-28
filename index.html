@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>data porfolio</title>
+
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f4f6f9;
+    }
+
+    .container {
+        width: 80%;
+        margin: auto;
+        background: white;
+        padding: 40px;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .bg-shape {
+        position: absolute;
+        top: 0;
+        right: -200px;
+        width: 500px;
+        height: 100%;
+        background: #1f4e79;
+        transform: skewX(-25deg);
+        z-index: 0;
+    }
+
+    h1 {
+        font-size: 36px;
+        color: #1f4e79;
+        margin-bottom: 30px;
+        position: relative;
+        z-index: 1;
+    }
+
+    .profile {
+        position: absolute;
+        top: 30px;
+        right: 70px;
+        z-index: 2;
+        text-align: center;
+    }
+
+    .profile img {
+        width: 160px;
+        height: 160px;
+        border-radius: 50%;
+        border: 8px solid #d9d9d9;
+        object-fit: cover;
+    }
+
+    .section {
+        margin-top: 40px;
+        z-index: 1;
+        position: relative;
+    }
+
+    .section-title {
+        background: #1f4e79;
+        display: inline-block;
+        padding: 10px 25px;
+        border-radius: 25px;
+        color: white;
+        font-weight: bold;
+        margin-bottom: 20px;
+    }
+
+    .section ul {
+        list-style: disc;
+        margin-left: 25px;
+    }
+
+    .row {
+        display: flex;
+        justify-content: space-between;
+        max-width: 450px;
+    }
+
+    .row span {
+        font-weight: 500;
+    }
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="bg-shape"></div>
+
+    <h1>data porfolio</h1>
+
+    <div class="profile">
+        <img src="foto/hro.jpg" alt="Foto Profil">
+    </div>
+
+    <!-- Data Pribadi -->
+    <div class="section">
+        <div class="section-title">📘 Data Pribadi</div>
+
+        <div class="row"><span>Nama</span> : irgi</div>
+        <div class="row"><span>Tanggal Lahir</span> : 30 maret 2009</div>
+        <div class="row"><span>Alamat</span> : desa sarireja</div>
+        <div class="row"><span>Nomor Telepon</span> : 12 8691 4937</div>
+        <div class="row"><span>Email</span> : irgi07@gmail,com</div>
+        <div class="row"><span>Status</span> : sekolah</div>
+    </div>
+
+    <!-- Pendidikan -->
+    <div class="section">
+        <div class="section-title">🎓 Pendidikan</div>
+
+        <ul>
+            <li>SD — 2015 - 2021</li>
+            <li>SMP — 2021 - 2024</li>
+            <li>smk — 2024 - 2027</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title">🎨 Hobi</div>
+
+        <ul>
+            <li>mengoding</li>
+            <li>-</li>
+            <li>-</li>
+            <li>-</li>
+        </ul>
+    </div>
+
+</div>
+
+</body>
+</html>
